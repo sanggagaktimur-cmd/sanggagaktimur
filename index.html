@@ -1,0 +1,86 @@
+html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sang Gagak Timur | Band</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background:#0d0d0d; color:#eee; line-height:1.6; }
+  header { text-align:center; padding:80px 20px; background:linear-gradient(135deg,#1a1a1a,#3a1a1a); }
+  header h1 { font-size:3rem; letter-spacing:4px; color:#e63946; text-transform:uppercase; }
+  header p { color:#aaa; margin-top:10px; font-style:italic; }
+  nav { display:flex; justify-content:center; gap:20px; padding:15px; background:#111; position:sticky; top:0; z-index:10; border-bottom:1px solid #333; }
+  nav a { color:#eee; text-decoration:none; font-weight:600; font-size:0.9rem; }
+  nav a:hover { color:#e63946; }
+  section { max-width:900px; margin:60px auto; padding:0 20px; }
+  h2 { color:#e63946; border-left:4px solid #e63946; padding-left:12px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:15px; }
+  .card { background:#1a1a1a; padding:20px; border-radius:10px; border:1px solid #2a2a2a; }
+  .card h3 { color:#e63946; margin-bottom:8px; }
+  a.btn { display:inline-block; margin-top:20px; padding:12px 24px; background:#e63946; color:#fff; text-decoration:none; border-radius:8px; font-weight:bold; }
+  a.btn:hover { background:#c1121f; }
+  footer { text-align:center; padding:40px; color:#666; font-size:0.85rem; border-top:1px solid #222; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sang Gagak Timur</h1>
+  <p>— Suara dari Timur yang Tak Pernah Padam —</p>
+  <a class="btn" href="#kontak">Booking Sekarang</a>
+</header>
+
+<nav>
+  <a href="#profil">Profil</a>
+  <a href="#jadwal">Jadwal</a>
+  <a href="#galeri">Galeri</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="profil">
+  <h2>Profil Band</h2>
+  <p>Sang Gagak Timur adalah band yang lahir dari semangat bawah tanah, membawa warna musik yang gelap, tajam, dan penuh energi. Kami menyuarakan kegelisahan, harapan, dan perlawanan melalui lirik dan nada.</p>
+  <div class="grid" style="margin-top:20px;">
+    <div class="card"><h3>Vokal</h3><p>Nama Vokalis</p></div>
+    <div class="card"><h3>Gitar</h3><p>Nama Gitaris</p></div>
+    <div class="card"><h3>Bass</h3><p>Nama Bassis</p></div>
+    <div class="card"><h3>Drum</h3><p>Nama Drummer</p></div>
+  </div>
+</section>
+
+<section id="jadwal">
+  <h2>Jadwal Manggung</h2>
+  <div class="grid">
+    <div class="card"><h3>24 Des 2026</h3><p>Panggung Terbuka, Jakarta</p></div>
+    <div class="card"><h3>10 Jan 2027</h3><p>Festival Musik Timur, Bandung</p></div>
+    <div class="card"><h3>20 Feb 2027</h3><p>Live House, Yogyakarta</p></div>
+  </div>
+</section>
+
+<section id="galeri">
+  <h2>Galeri</h2>
+  <div class="grid">
+    <div class="card" style="height:180px; display:flex; align-items:center; justify-content:center;">Foto 1</div>
+    <div class="card" style="height:180px; display:flex; align-items:center; justify-content:center;">Foto 2</div>
+    <div class="card" style="height:180px; display:flex; align-items:center; justify-content:center;">Foto 3</div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Kontak & Sosial Media</h2>
+  <p>Untuk booking atau kolaborasi:</p>
+  <div class="grid" style="margin-top:15px;">
+    <div class="card"><h3>Email</h3><p>sanggagaktimur@email.com</p></div>
+    <div class="card"><h3>Instagram</h3><p>@sanggagaktimur</p></div>
+    <div class="card"><h3>WhatsApp</h3><p>+62 812-xxxx-xxxx</p></div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Sang Gagak Timur. All rights reserved.
+</footer>
+
+</body>
+</html>
